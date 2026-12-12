@@ -1,0 +1,2 @@
+# Show the SQL files in GitHub's language statistics
+*.sql linguist-detectable=true
